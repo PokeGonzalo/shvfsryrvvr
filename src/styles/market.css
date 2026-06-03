@@ -1,0 +1,52 @@
+.market-container {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #0f172a;
+
+    color: white;
+}
+
+.market-card {
+
+    width: 800px;
+
+    padding: 30px;
+}
+
+.plan-card {
+
+    border: 2px solid #333;
+
+    border-radius: 12px;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+    cursor: pointer;
+}
+
+.selected {
+
+    border-color: #8b5cf6;
+}
+
+.accept-btn {
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+}
